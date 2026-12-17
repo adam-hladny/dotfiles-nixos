@@ -6,6 +6,7 @@
 		./modules/boot.nix
 		./modules/hardware.nix
 		./modules/packages.nix
+		./modules/gaming.nix
 	];
 
 	networking.hostName = "nixos";

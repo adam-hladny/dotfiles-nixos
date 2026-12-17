@@ -6,6 +6,30 @@
 	home.stateVersion = "26.11";
 
 	programs.home-manager.enable = true;
+
+	services.polkit-gnome.enable = true;
+
+	home.sessionVariables = {
+		XCURSOR_THEME = "Adwaita";
+		XCURSOR_SIZE = "24";
+	};
+
+	home.packages = with pkgs; [
+		fastfetch
+		waybar
+		swaynotificationcenter
+		grim
+		slurp
+		wl-clipboard
+		wireplumber
+		networkmanagerapplet
+		blueman
+		glib
+		whitesur-gtk-theme
+		whitesur-icon-theme
+		whitesur-cursors
+		nerd-fonts.iosevka
+	];
 	
 	home.file = {
 		".bashrc".source = ../config/bash/.bashrc;
